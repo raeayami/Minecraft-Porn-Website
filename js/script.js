@@ -14,6 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
           link.classList.add("active");
         }
       });
+    
     })
     .catch(error => console.error("Error loading navbar:", error));
 });
