@@ -1,0 +1,75 @@
+@font-face {
+  font-family: 'Minecraft Ten';
+  src: url('../fonts/MinecraftTen-VGORe.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Minecraft Ten', monospace;
+  background-color: #f4f4f4;
+  text-align: center;
+  margin-top: 50px;
+  margin: 0;
+  min-height: 200vh;
+  background-image: url("../assets/online_BG.png");
+  background-repeat: repeat;
+  background-size: auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#navbar-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url("../assets/navbar_BG.png");
+    background-repeat: repeat;
+    background-size: auto;
+    padding: 1rem 2rem;
+}
+
+.logo img {
+    height: 40px; /* Adjust to fit your navbar */
+    width: auto; /* Keeps aspect ratio without stretching */
+    display: block;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #00d4ff;
+  font-weight: bold;
+}
+
+main {
+    padding: 2rem;
+    min-height: 200vh; /* Temporary height so you can test scrolling */
+}
+
+h1 {
+  color: #333;
+}
